@@ -45,7 +45,7 @@ wasm-bindgen = "0.2.129"
 wasm-bindgen-futures = "0.4.79"
 web-sys = { version = "0.3.106", features = ["Crypto", "CryptoKey", "SubtleCrypto"] }
 tokio-postgres = { version = "0.7.15", default-features = false }
-worker = { version = "0.8.7", features = ["queue", "tokio-postgres"] }
+worker = { version = "0.9.0", features = ["queue", "tokio-postgres"] }
 
 # The Worker reaches Postgres through a Hyperdrive socket; getrandom
 # needs the browser's crypto there for SCRAM.
