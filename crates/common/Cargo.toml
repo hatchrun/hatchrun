@@ -19,7 +19,7 @@ worker = ["dep:serde_json", "dep:worker"]
 
 [dependencies]
 serde_json = { version = "1.0.154", optional = true }
-worker = { version = "0.8.7", optional = true }
+worker = { version = "0.9.0", optional = true }
 
 [lints]
 workspace = true
